@@ -1,0 +1,4 @@
+this project is about making a functioning todo list clip using ocaml 
+
+the program should be able to make update and remove task
+the task should also be able to be completed

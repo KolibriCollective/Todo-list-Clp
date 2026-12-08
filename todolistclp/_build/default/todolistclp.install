@@ -1,0 +1,8 @@
+lib: [
+  "_build/install/default/lib/todolistclp/META"
+  "_build/install/default/lib/todolistclp/dune-package"
+  "_build/install/default/lib/todolistclp/opam"
+]
+bin: [
+  "_build/install/default/bin/todolistclp.exe"
+]
